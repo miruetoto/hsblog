@@ -97,7 +97,8 @@ fontsize: 0.85em
 `-` 위의 방법으로 구한 모든 항적 쌍에 대한 결과는 아래의 대시보드에서 확인할 수 있음.
 
 ```{=html}
-<iframe class="tpt-dashboard" src="attachments/261216_48737d_07.html" title="두꺼운 펜 시뮬레이션 — 591척 가운데 아무 두 배" style="width:100%;height:2100px;border:1px solid #d8dde6;border-radius:8px"></iframe>
+<iframe class="tpt-dashboard" src="attachments/261216_48737d_07.html" title="두꺼운 펜 시뮬레이션 — 591척 가운데 아무 두 배" style="width:100%;height:1600px;border:1px solid #d8dde6;border-radius:8px"></iframe>
+<script>window.addEventListener("message",function(e){var d=e.data;if(!d||!d.tptDashH)return;var f=document.querySelector("iframe.tpt-dashboard");if(f&&e.source===f.contentWindow){f.style.height=(d.tptDashH+8)+"px";}});</script>
 ```
 
 [대시보드를 새 창에서 열기](대시보드/두꺼운펜_시뮬레이션.html)
