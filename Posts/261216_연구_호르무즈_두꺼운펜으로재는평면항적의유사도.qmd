@@ -4,7 +4,25 @@ author: 최규빈
 date: 12/16/2026
 draft: false
 output-file: 261216_48737d.html
-fontsize: 0.85em
+include-in-header:
+  - text: |
+      <style>
+      main.content { font-size: 1.08rem; color: #2a2a2a; line-height: 1.8; }
+      main.content p, main.content li { word-break: keep-all; }
+      main.content a { overflow-wrap: anywhere; word-break: break-all; }
+      main.content code:not(pre code) { background: none; color: inherit; font-family: inherit; font-size: 1em; padding: 0; }
+      main.content table { font-size: 0.95rem; width: auto; margin-left: auto; margin-right: auto; }
+      main.content table col { width: auto !important; }
+      main.content table th, main.content table td { padding: .4rem .6rem; vertical-align: middle; }
+      main.content table th:not(:first-child), main.content table td:not(:first-child) { white-space: nowrap; }
+      main.content .figure-caption, main.content figcaption, main.content caption { font-size: .95rem; color: #444; }
+      main.content .math.display { font-size: 1.0em !important; }
+      main.content mjx-container[display="true"] { overflow-x: auto; overflow-y: hidden; max-width: 100%; padding: .2rem 0; }
+      @media (max-width: 760px) {
+        main.content { font-size: 1.0rem; }
+        main.content table { display: block; overflow-x: auto; }
+      }
+      </style>
 ---
 
 # 1. Intro
@@ -101,7 +119,7 @@ fontsize: 0.85em
 <script>window.addEventListener("message",function(e){var d=e.data;if(!d||!d.tptDashH)return;var f=document.querySelector("iframe.tpt-dashboard");if(f&&e.source===f.contentWindow){f.style.height=(d.tptDashH+8)+"px";}});</script>
 ```
 
-[대시보드를 새 창에서 열기](대시보드/두꺼운펜_시뮬레이션.html)
+[대시보드를 새 창에서 열기](attachments/261216_48737d_07.html)
 
 
 ## 3.2 이론
