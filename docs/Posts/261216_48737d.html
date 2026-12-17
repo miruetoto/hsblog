@@ -278,7 +278,7 @@ window.Quarto = {
 </ul>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src="attachments/261216_48737d_05.png" class="img-fluid figure-img"></p>
+<p><img src="attachments/261216_48737d_25.png" class="img-fluid figure-img"></p>
 <figcaption>그림5: 시각 <span class="math inline">\(t\)</span> 를 고정한 창 하나에서 유사도를 재는 과정</figcaption>
 </figure>
 </div>
@@ -438,95 +438,7 @@ window.Quarto = {
 <figcaption>그림18: 591척 거리 행렬 — 이상적인 경우(같은 시기 쌍은 가깝고 다른 시기 쌍은 멂) · 기존 네 거리(유클리드 · DTW · 이산 프레셰 · 하우스도르프) · eTPT 셋(평균 · 최댓값 · 최솟값, <span class="math inline">\(1-\rho\)</span>).</figcaption>
 </figure>
 </div>
-<p><code>-</code> 거리 행렬 · 유사도 행렬이 얼마나 좋은지를 가늠하는 지표로, 분류 결과를 살펴봄(6절 참고).</p>
-<table class="caption-top table">
-<caption>배 591척(정상 565 · 비정상 26)을 나눈 결과. ACC = accuracy · PRE = precision · REC = recall · AUC = area under the ROC curve · PR-AUC = area under the precision–recall curve.</caption>
-<colgroup>
-<col style="width: 44%">
-<col style="width: 9%">
-<col style="width: 8%">
-<col style="width: 8%">
-<col style="width: 8%">
-<col style="width: 9%">
-<col style="width: 9%">
-</colgroup>
-<thead>
-<tr class="header">
-<th>방법론</th>
-<th style="text-align: right;">ACC</th>
-<th style="text-align: right;">PRE</th>
-<th style="text-align: right;">REC</th>
-<th style="text-align: right;">F1</th>
-<th style="text-align: right;">AUC</th>
-<th style="text-align: right;">PR-AUC</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>eTPT(TypeC) · <span class="math inline">\(\rho\)</span> 평균 · 행렬</td>
-<td style="text-align: right;"><strong>0.937</strong></td>
-<td style="text-align: right;"><strong>0.33</strong></td>
-<td style="text-align: right;">0.42</td>
-<td style="text-align: right;"><strong>0.37</strong></td>
-<td style="text-align: right;">0.805</td>
-<td style="text-align: right;"><strong>0.305</strong></td>
-</tr>
-<tr class="even">
-<td>eTPT(TypeC) · <span class="math inline">\(\rho\)</span> 최댓값 · 행렬</td>
-<td style="text-align: right;">0.854</td>
-<td style="text-align: right;">0.05</td>
-<td style="text-align: right;">0.12</td>
-<td style="text-align: right;">0.07</td>
-<td style="text-align: right;">0.647</td>
-<td style="text-align: right;">0.105</td>
-</tr>
-<tr class="odd">
-<td>eTPT(TypeC) · <span class="math inline">\(\rho\)</span> 최솟값 · 행렬</td>
-<td style="text-align: right;">0.898</td>
-<td style="text-align: right;">0.21</td>
-<td style="text-align: right;">0.46</td>
-<td style="text-align: right;">0.29</td>
-<td style="text-align: right;"><strong>0.810</strong></td>
-<td style="text-align: right;">0.247</td>
-</tr>
-<tr class="even">
-<td>유클리드 · 거리 · 행렬</td>
-<td style="text-align: right;">0.890</td>
-<td style="text-align: right;">0.20</td>
-<td style="text-align: right;"><strong>0.50</strong></td>
-<td style="text-align: right;">0.29</td>
-<td style="text-align: right;">0.740</td>
-<td style="text-align: right;">0.197</td>
-</tr>
-<tr class="odd">
-<td>DTW · 거리 · 행렬</td>
-<td style="text-align: right;">0.866</td>
-<td style="text-align: right;">0.12</td>
-<td style="text-align: right;">0.31</td>
-<td style="text-align: right;">0.17</td>
-<td style="text-align: right;">0.794</td>
-<td style="text-align: right;">0.177</td>
-</tr>
-<tr class="even">
-<td>이산 프레셰 · 거리 · 행렬</td>
-<td style="text-align: right;">0.904</td>
-<td style="text-align: right;">0.17</td>
-<td style="text-align: right;">0.31</td>
-<td style="text-align: right;">0.22</td>
-<td style="text-align: right;">0.690</td>
-<td style="text-align: right;">0.168</td>
-</tr>
-<tr class="odd">
-<td>하우스도르프 · 거리 · 행렬</td>
-<td style="text-align: right;">0.914</td>
-<td style="text-align: right;">0.20</td>
-<td style="text-align: right;">0.31</td>
-<td style="text-align: right;">0.24</td>
-<td style="text-align: right;">0.697</td>
-<td style="text-align: right;">0.148</td>
-</tr>
-</tbody>
-</table>
+<p><code>-</code> 거리 행렬 · 유사도 행렬이 얼마나 좋은지를 가늠하는 지표로, 분류 결과를 살펴봄. 결과는 6.2 의 표(스칼라)를 보라.</p>
 <p><code>-</code> 결과가 나쁜 건 아니지만 썩 만족스럽지 않음. eTPT의 성능이 다소 우위에 있으나 전체적인 성능 자체가 안 좋아서 논문에 사용할 수 없음.</p>
 </section>
 </section>
@@ -547,7 +459,7 @@ window.Quarto = {
 <figcaption>그림19: <span class="math inline">\(\rho(t)\)</span> 가 같아도 두 항적의 움직임은 다를 수 있음.</figcaption>
 </figure>
 </div>
-<p><code>-</code> 결론적으로 우리가 두 항적 간 유사도를 측정하기 위해 제안하는 것은 <span class="math inline">\(\mathrm{IoU}(t)\)</span> 와 <span class="math inline">\(\mathrm{Gap}(t)\)</span> 임. 이를 이용하여 분류 과제를 수행한 결과는 6장에 있음(결과가 좋음).</p>
+<p><code>-</code> 결론적으로 우리가 두 항적 간 유사도를 측정하기 위해 제안하는 것은 <span class="math inline">\(\mathrm{IoU}(t)\)</span> 와 <span class="math inline">\(\mathrm{Gap}(t)\)</span> 임. 이를 이용하여 분류 과제를 수행한 결과는 6.2 의 표(함수)를 보라(결과가 좋음).</p>
 </section>
 <section id="분류" class="level1">
 <h1>6. 분류</h1>
@@ -588,7 +500,7 @@ window.Quarto = {
 <section id="결과" class="level2">
 <h2 class="anchored" data-anchor-id="결과">6.2 결과</h2>
 <table class="caption-top table">
-<caption>배 591척(정상 565 · 비정상 26)을 분류한 결과</caption>
+<caption>배 591척(정상 565 · 비정상 26)을 분류한 결과. ACC = accuracy · PRE = precision · REC = recall · AUC = area under the ROC curve · PR-AUC = area under the precision–recall curve.</caption>
 <colgroup>
 <col style="width: 11%">
 <col style="width: 14%">
@@ -611,7 +523,7 @@ window.Quarto = {
 </thead>
 <tbody>
 <tr class="odd">
-<td><strong>함수</strong> (쌍마다 시각에 따른 곡선)</td>
+<td><strong>함수</strong> (5절)</td>
 <td style="text-align: right;"></td>
 <td style="text-align: right;"></td>
 <td style="text-align: right;"></td>
@@ -683,7 +595,7 @@ window.Quarto = {
 <td style="text-align: right;">0.377</td>
 </tr>
 <tr class="odd">
-<td><strong>스칼라</strong> (쌍마다 값 하나)</td>
+<td><strong>스칼라</strong> (4절)</td>
 <td style="text-align: right;"></td>
 <td style="text-align: right;"></td>
 <td style="text-align: right;"></td>
