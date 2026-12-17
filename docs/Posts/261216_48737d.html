@@ -270,10 +270,9 @@ window.Quarto = {
 </ul>
 <p><code>-</code> 확장 방법: 확장은 여러 방법으로 가능함. 이 문서에서는 현재 결과가 가장 잘 나오고 있는 TypeC를 소개함.</p>
 <ul>
-<li><p><strong>Step 1.</strong> 창 만들기: 시각 <span class="math inline">\(t\)</span> 부터 <span class="math inline">\(\tau\)</span> 동안의 두 항적 조각 <span class="math inline">\(W_t^\tau(X)\)</span>, <span class="math inline">\(W_t^\tau(Y)\)</span> 를 잡음(그림5 (1)). 펜 반지름은 <span class="math inline">\(r=\gamma\tau/2\)</span> 임(<span class="math inline">\(\gamma\)</span> = 17.7 km/h, 배의 전형적 속도).</p></li>
-<li><p><strong>Step 2.</strong> 공통 축 만들기: 두 창의 현 <span class="math inline">\(c_X=X(t+\tau)-X(t)\)</span>, <span class="math inline">\(c_Y=Y(t+\tau)-Y(t)\)</span> 를 단위 벡터로 만들어 더한 방향을 진행 축 <span class="math inline">\(u\)</span> 로, 그 수직을 <span class="math inline">\(v\)</span> 로 둠(그림5 (2)).</p></li>
-<li><p><strong>Step 3.</strong> 상자 만들기: <span class="math inline">\((u,v)\)</span> 축에서 각 창의 축별 최솟값 · 최댓값에 <span class="math inline">\(r\)</span> 을 붙여 상자 <span class="math inline">\(B_X\)</span>, <span class="math inline">\(B_Y\)</span> 를 만들고, 둘을 덮는 최소 상자 <span class="math inline">\(B\)</span> 를 잡음(그림5 (3)).</p></li>
-<li><p><strong>Step 4.</strong> 유사도 측정: 일반화 IoU(generalized intersection over union, GIoU; Rezatofighi 외, 2019)를 이용하여 구함. 즉 두 상자가 겹친 몫에서, 둘을 덮는 상자 <span class="math inline">\(B\)</span> 안의 빈 곳의 몫을 뺌(<span class="math inline">\(|\cdot|\)</span> 은 넓이 · 그림5 (4)).</p>
+<li><p><strong>Step 1.</strong> 창과 공통 축 만들기: 시각 <span class="math inline">\(t\)</span> 부터 <span class="math inline">\(\tau\)</span> 동안의 두 항적 조각 <span class="math inline">\(W_t^\tau(X)\)</span>, <span class="math inline">\(W_t^\tau(Y)\)</span> 를 잡고(그림5 (1)), 두 조각의 현 <span class="math inline">\(c_X=X(t+\tau)-X(t)\)</span>, <span class="math inline">\(c_Y=Y(t+\tau)-Y(t)\)</span> 를 단위 벡터로 만들어 더한 방향을 진행 축 <span class="math inline">\(u\)</span> 로, 그 수직을 <span class="math inline">\(v\)</span> 로 둠(그림5 (2)). 펜 반지름은 <span class="math inline">\(r=\gamma\tau/2\)</span> 임(<span class="math inline">\(\gamma\)</span> = 17.7 km/h, 배의 전형적 속도).</p></li>
+<li><p><strong>Step 2.</strong> 상자 만들기: <span class="math inline">\((u,v)\)</span> 축에서 각 창의 축별 최솟값 · 최댓값에 <span class="math inline">\(r\)</span> 을 붙여 상자 <span class="math inline">\(B_X\)</span>, <span class="math inline">\(B_Y\)</span> 를 만들고, 둘을 덮는 최소 상자 <span class="math inline">\(B\)</span> 를 잡음(그림5 (3)).</p></li>
+<li><p><strong>Step 3.</strong> 유사도 측정: 일반화 IoU(generalized intersection over union, GIoU; Rezatofighi 외, 2019)를 이용하여 구함. 즉 두 상자가 겹친 몫에서, 둘을 덮는 상자 <span class="math inline">\(B\)</span> 안의 빈 곳의 몫을 뺌(<span class="math inline">\(|\cdot|\)</span> 은 넓이 · 그림5 (4)).</p>
 <p><span class="math display">\[
 \rho=\mathrm{GIoU}(B_X,B_Y;B)=\underbrace{\frac{|B_X\cap B_Y|}{|B_X\cup B_Y|}}_{\mathrm{IoU}}-\underbrace{\frac{|B\setminus(B_X\cup B_Y)|}{|B|}}_{\mathrm{Gap}}
 \]</span></p>
@@ -282,10 +281,10 @@ window.Quarto = {
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
 <p><img src="attachments/261216_48737d_05.png" class="img-fluid figure-img"></p>
-<figcaption>그림5: 시각 <span class="math inline">\(t\)</span> 를 고정한 창 하나에서 유사도를 재는 네 단계</figcaption>
+<figcaption>그림5: 시각 <span class="math inline">\(t\)</span> 를 고정한 창 하나에서 유사도를 재는 과정</figcaption>
 </figure>
 </div>
-<p><code>-</code> 위의 Step 1-4를 시간을 따라 반복하면 그림6 (b)와 같은 곡선을 얻는다.</p>
+<p><code>-</code> 위의 Step 1-3을 시간을 따라 반복하면 그림6 (b)와 같은 곡선을 얻는다.</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
 <p><img src="attachments/261216_48737d_06.gif" class="img-fluid figure-img"></p>
