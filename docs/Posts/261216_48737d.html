@@ -445,7 +445,7 @@ window.Quarto = {
 <figcaption>그림18: 591척 거리 행렬 — 이상적인 경우(같은 시기 쌍은 가깝고 다른 시기 쌍은 멂) · 기존 네 거리(유클리드 · DTW · 이산 프레셰 · 하우스도르프) · 확장된 TPT 셋(평균 · 최댓값 · 최솟값, <span class="math inline">\(1-\rho\)</span>).</figcaption>
 </figure>
 </div>
-<p><code>-</code> 거리 행렬 · 유사도 행렬이 얼마나 좋은지를 가늠하는 지표로, 6절과 같은 3-클래스 분류기의 분류 결과를 살펴보았음(배 하나 빼기로 잼 · 배 분류는 6.1 의 Step 5 · <span class="math inline">\(\tau\)</span> 와 임계는 방법마다 그 안에서 고름).</p>
+<p><code>-</code> 거리 행렬 · 유사도 행렬이 얼마나 좋은지를 가늠하는 지표로, 6절과 같은 분류기의 분류 결과를 살펴보았음(배 하나 빼기로 잼 · 배 분류는 6.1 의 Step 5 · <span class="math inline">\(\tau\)</span> 와 임계는 방법마다 그 안에서 고름).</p>
 <table class="caption-top table">
 <caption>배 591척(정상 565 · 비정상 26)을 나눈 결과. ACC = accuracy · PRE = precision · REC = recall · AUC = area under the ROC curve · PR-AUC = area under the precision–recall curve · TP = true positive.</caption>
 <colgroup>
@@ -473,73 +473,73 @@ window.Quarto = {
 <tbody>
 <tr class="odd">
 <td>확장된 TPT 평균</td>
-<td style="text-align: right;">0.932</td>
-<td style="text-align: right;"><strong>0.27</strong></td>
-<td style="text-align: right;"><strong>0.31</strong></td>
-<td style="text-align: right;"><strong>0.29</strong></td>
-<td style="text-align: right;">0.780</td>
-<td style="text-align: right;"><strong>0.263</strong></td>
-<td style="text-align: right;">30 · 8</td>
+<td style="text-align: right;"><strong>0.937</strong></td>
+<td style="text-align: right;"><strong>0.33</strong></td>
+<td style="text-align: right;">0.42</td>
+<td style="text-align: right;"><strong>0.37</strong></td>
+<td style="text-align: right;">0.805</td>
+<td style="text-align: right;"><strong>0.305</strong></td>
+<td style="text-align: right;">33 · 11</td>
 </tr>
 <tr class="even">
 <td>확장된 TPT 최댓값</td>
-<td style="text-align: right;">0.777</td>
-<td style="text-align: right;">0.03</td>
+<td style="text-align: right;">0.854</td>
+<td style="text-align: right;">0.05</td>
 <td style="text-align: right;">0.12</td>
-<td style="text-align: right;">0.04</td>
-<td style="text-align: right;">0.497</td>
-<td style="text-align: right;">0.045</td>
-<td style="text-align: right;">112 · 3</td>
+<td style="text-align: right;">0.07</td>
+<td style="text-align: right;">0.647</td>
+<td style="text-align: right;">0.105</td>
+<td style="text-align: right;">66 · 3</td>
 </tr>
 <tr class="odd">
 <td>확장된 TPT 최솟값(<span class="math inline">\(d_\tau=1-\min_t\rho_t^\tau\)</span>)</td>
-<td style="text-align: right;">0.924</td>
-<td style="text-align: right;">0.23</td>
-<td style="text-align: right;"><strong>0.31</strong></td>
-<td style="text-align: right;">0.26</td>
+<td style="text-align: right;">0.898</td>
+<td style="text-align: right;">0.21</td>
+<td style="text-align: right;">0.46</td>
+<td style="text-align: right;">0.29</td>
 <td style="text-align: right;"><strong>0.810</strong></td>
-<td style="text-align: right;">0.236</td>
-<td style="text-align: right;">35 · 8</td>
+<td style="text-align: right;">0.247</td>
+<td style="text-align: right;">58 · 12</td>
 </tr>
 <tr class="even">
 <td>기존: 유클리드</td>
-<td style="text-align: right;">0.914</td>
-<td style="text-align: right;">0.16</td>
-<td style="text-align: right;">0.23</td>
-<td style="text-align: right;">0.19</td>
-<td style="text-align: right;">0.726</td>
+<td style="text-align: right;">0.890</td>
+<td style="text-align: right;">0.20</td>
+<td style="text-align: right;"><strong>0.50</strong></td>
+<td style="text-align: right;">0.29</td>
+<td style="text-align: right;">0.740</td>
 <td style="text-align: right;">0.197</td>
-<td style="text-align: right;">37 · 6</td>
+<td style="text-align: right;">65 · 13</td>
 </tr>
 <tr class="odd">
 <td>기존: DTW</td>
-<td style="text-align: right;"><strong>0.939</strong></td>
-<td style="text-align: right;">0.19</td>
+<td style="text-align: right;">0.866</td>
 <td style="text-align: right;">0.12</td>
-<td style="text-align: right;">0.14</td>
-<td style="text-align: right;">0.732</td>
-<td style="text-align: right;">0.163</td>
-<td style="text-align: right;">16 · 3</td>
+<td style="text-align: right;">0.31</td>
+<td style="text-align: right;">0.17</td>
+<td style="text-align: right;">0.794</td>
+<td style="text-align: right;">0.177</td>
+<td style="text-align: right;">69 · 8</td>
 </tr>
 <tr class="even">
 <td>기존: 이산 프레셰</td>
-<td style="text-align: right;">0.909</td>
-<td style="text-align: right;">0.18</td>
-<td style="text-align: right;"><strong>0.31</strong></td>
-<td style="text-align: right;">0.23</td>
-<td style="text-align: right;">0.734</td>
-<td style="text-align: right;">0.180</td>
-<td style="text-align: right;">44 · 8</td>
+<td style="text-align: right;">0.904</td>
+<td style="text-align: right;">0.17</td>
+<td style="text-align: right;">0.31</td>
+<td style="text-align: right;">0.22</td>
+<td style="text-align: right;">0.690</td>
+<td style="text-align: right;">0.168</td>
+<td style="text-align: right;">47 · 8</td>
 </tr>
 <tr class="odd">
 <td>기존: 하우스도르프</td>
-<td style="text-align: right;">0.893</td>
-<td style="text-align: right;">0.15</td>
-<td style="text-align: right;"><strong>0.31</strong></td>
+<td style="text-align: right;">0.914</td>
 <td style="text-align: right;">0.20</td>
-<td style="text-align: right;">0.759</td>
-<td style="text-align: right;">0.178</td>
-<td style="text-align: right;">53 · 8</td>
+<td style="text-align: right;">0.31</td>
+<td style="text-align: right;">0.24</td>
+<td style="text-align: right;">0.697</td>
+<td style="text-align: right;">0.148</td>
+<td style="text-align: right;">41 · 8</td>
 </tr>
 </tbody>
 </table>
@@ -573,9 +573,9 @@ window.Quarto = {
 <ul>
 <li><strong>Step 1.</strong> 쌍 만들기: 배 <span class="math inline">\(n\)</span>척에서 쌍 <span class="math inline">\(n(n-1)/2\)</span>개를 만듦. 쌍의 참 클래스는 (1) 정상–정상 (2) 정상–비정상 (3) 비정상–비정상 가운데 하나임.</li>
 <li><strong>Step 2.</strong> 쌍 유사도 곡선(제안 · 확장된 TPT): 쌍마다 두 항적 위로 창 <span class="math inline">\([t,t+\tau]\)</span> 를 옮기며 <span class="math inline">\(\mathrm{IoU}(t)\)</span> · <span class="math inline">\(\mathrm{Gap}(t)\)</span> 를 구함(창이 두 배 모두의 보고 구간 안일 때만 잼 · <span class="math inline">\(\tau\)</span> = 0.25–6시간 15분 간격 24개). 이것을 모든 쌍에 되풀이해 곡선 다발을 얻음.</li>
-<li><strong>Step 3.</strong> 쌍 분류 모델(분류의 전처리): 곡선이 쌍마다 다른 자리에서 끊기므로 두 곡선을 함께 MFPCA(multivariate functional principal component analysis · Chiou 방식)로 줄여 쌍마다 점수를 얻고(부분 관측 곡선용 PACE(principal analysis by conditional expectation) · 누적 분산 95%), 점수로 세 클래스를 맞히는 다항 로지스틱 분류기(클래스 무게 균형)로 쌍마다 확률 <span class="math inline">\(p_{ij}\)</span>를 얻음.</li>
-<li><strong>Step 4.</strong> 그래프 구성: 배를 노드, 쌍을 엣지로 두고, 엣지마다 세 확률을 더하지 않고 그대로 단 표 <span class="math inline">\(\phi_{ij}(y_i,y_j)=\log p_{ij}(c(y_i,y_j))\)</span> 를 붙임(<span class="math inline">\(y_i=1\)</span>: 배 <span class="math inline">\(i\)</span> 비정상 · <span class="math inline">\(c(y_i,y_j)\)</span>: 두 배 라벨이 정하는 쌍 클래스).</li>
-<li><strong>Step 5.</strong> 배 분류: 591척에 정상 · 비정상을 한꺼번에 붙이는 모든 경우 가운데, 엣지마다 두 배 라벨에 맞는 표 값을 모두 더한 점수 <span class="math inline">\(\sum_{i&lt;j}\phi_{ij}(y_i,y_j)-c\sum_i n_iy_i\)</span> 가 가장 큰 경우를 고름(MAP(maximum a posteriori) · ICM(iterated conditional modes)으로 풂 · <span class="math inline">\(n_i\)</span>: 배 <span class="math inline">\(i\)</span> 가 낀 쌍의 수 · <span class="math inline">\(c\)</span>: 임계).</li>
+<li><strong>Step 3.</strong> 쌍 분류 모델(분류의 전처리): 곡선이 쌍마다 다른 자리에서 끊기므로 두 곡선을 함께 MFPCA(multivariate functional principal component analysis · Chiou 방식)로 줄여 쌍마다 점수를 얻고(부분 관측 곡선용 PACE(principal analysis by conditional expectation) · 누적 분산 95%), 한쪽 배(앵커)의 정답을 알 때 다른 쪽이 앵커와 같은 쪽인지를 맞히는 2-클래스 로지스틱 분류기 둘(앵커가 정상이면 NN(정상–정상) 대 NA(정상–비정상), 비정상이면 AA(비정상–비정상) 대 NA · 각각 클래스 무게 균형)로 쌍마다 로그 오즈 <span class="math inline">\(\ell_{ij}\)</span>(배 <span class="math inline">\(i\)</span> 가 비정상일 쪽)를 얻음.</li>
+<li><strong>Step 4.</strong> 쌍 판정 모으기: 배 <span class="math inline">\(i\)</span> 를 정답을 아는 다른 배 <span class="math inline">\(j\)</span> 들과 짝지어 얻은 <span class="math inline">\(\ell_{ij}\)</span> 를 평균 냄 — <span class="math inline">\(\bar\ell_i=\frac{1}{n_i}\sum_j \ell_{ij}\)</span>(<span class="math inline">\(n_i\)</span>: 배 <span class="math inline">\(i\)</span> 가 낀 쌍의 수).</li>
+<li><strong>Step 5.</strong> 배 분류: <span class="math inline">\(\bar\ell_i\)</span> 가 임계 <span class="math inline">\(c\)</span> 보다 크면 비정상으로 판정함.</li>
 </ul>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
@@ -587,13 +587,14 @@ window.Quarto = {
 <ul>
 <li>Step 1과 Step 3은 전쟁 이후의 적은 샘플(항적 26개)을 보완하는 트릭임. 실제로 전쟁후 항적(비정상 항적)은 26개에 불과하지만, 두 항적을 비교한 쌍을 샘플로 만들면 전체 샘플 <span class="math inline">\(n=591\)</span>(정상 항적 565 · 비정상 항적 26)이 쌍 <span class="math inline">\(n(n-1)/2=174{,}345\)</span>개(정상–정상 159,330 · 정상–비정상 14,690 · 비정상–비정상 325)로 바뀜. 즉 비정상 항적 하나마다 정상 항적 565개와 얼마나 다른지 하나하나 비교하면서 데이터를 남김없이 살펴보는 셈임.</li>
 <li>Step 2는 TPT를 적용하는 과정임. 확장된 TPT는 두 항적이 각 <span class="math inline">\(t\)</span> 마다 얼마나 비슷한지(<span class="math inline">\(\mathrm{IoU}(t)\)</span>)와 얼마나 비슷하지 않은지(<span class="math inline">\(\mathrm{Gap}(t)\)</span>)를 동시에 예민하게 측정함. 즉 이 논문의 메인 기여는 해석하기 어려운 주어진 자료 <span class="math inline">\((t,X_t,Y_t)\)</span> 를 거의 정보 손실 없이 좀 더 다루기 쉬운 <span class="math inline">\((t,\mathrm{IoU}(t))\)</span>, <span class="math inline">\((t,\mathrm{Gap}(t))\)</span> 와 같은 형태로 변환하는 데 있음.</li>
-<li>Step 3은 3-클래스 분류를 하는 과정임. 이 분류기의 결과가 Step 4-5에 거의 그대로 쓰이므로 이 분류기의 성능이 매우 중요함.
+<li>Step 3은 2-클래스 분류를 하는 과정임(앵커의 정답을 알 때 상대가 앵커와 같은 쪽인지). 이 분류기의 결과가 Step 4-5에 거의 그대로 쓰이므로 이 분류기의 성능이 매우 중요함.
 <ul>
+<li>처음에는 세 클래스(NN · NA · AA)를 한꺼번에 학습했는데, 앵커의 정답을 알면 쌍은 두 클래스뿐이라 학습도 2-클래스로 바꿈 → F1 0.71 → 0.82(맞힌 비정상 20 → 23척).</li>
 <li>그런데 사실 좀 틀려도 괜찮음.</li>
-<li>어차피 Step 4-5에서 새로운 관측치가 기존 관측치들과 얼마나 다른지 판단할 때는, 새로운 관측치를 항적 1과 비교한 쌍의 타입이 NN(정상–정상) · NA(정상–비정상) · AA(비정상–비정상) 가운데 무엇인지, 항적 2와 비교한 쌍의 타입이 무엇인지, … 를 항적 <span class="math inline">\(n\)</span>까지 모두 판단한 결과를 다 활용하기 때문임.</li>
+<li>어차피 Step 4-5에서 새로운 관측치가 기존 관측치들과 얼마나 다른지 판단할 때는, 새로운 관측치를 항적 1(정답 앎)과 비교해 같은 쪽인지 다른 쪽인지, 항적 2와 비교해 같은 쪽인지 다른 쪽인지, … 를 항적 <span class="math inline">\(n\)</span>까지 모두 판단한 결과를 다 활용하기 때문임.</li>
 <li>그래서 몇 개가 틀려도 전체가 다 같이 틀리지만 않으면 Step 4-5를 거쳐 나오는 최종 성능은 좋음.</li>
 </ul></li>
-<li>Step 4-5는 그래프 컷을 이용하는 단계인데, 사실 성능에 그렇게 특별히 기여하지는 않음(Step 3의 결과를 단순히 평균 내는 방식으로 해도 어느 정도는 잘 나옴).</li>
+<li>Step 4-5는 Step 3의 결과를 배마다 평균 내어 임계로 자르는 단계임. 그래프 컷(MAP)을 써 봐도 성능은 거의 같았음(3-클래스 학습에서 F1 0.73 대 0.71).</li>
 </ul>
 <p><code>-</code> 참고: Step 3 에서 사용하는 분류기의 종류, Step 4-5 에서 사용하는 분류기의 종류는 사용자가 자유롭게 고를 수 있음.</p>
 <p><code>-</code> 평가: leave-one-out(LOO).</p>
@@ -631,174 +632,144 @@ window.Quarto = {
 </thead>
 <tbody>
 <tr class="odd">
-<td><span style="color:#C0392B">제안: <span class="math inline">\(\mathrm{IoU}(t)\)</span> · <span class="math inline">\(\mathrm{Gap}(t)\)</span> 두 곡선 MFPCA Chiou<sup>a</sup></span></td>
-<td style="text-align: right;"><span style="color:#C0392B"><strong>0.975</strong></span></td>
-<td style="text-align: right;"><span style="color:#C0392B"><strong>0.69</strong></span></td>
-<td style="text-align: right;"><span style="color:#C0392B">0.77</span></td>
-<td style="text-align: right;"><span style="color:#C0392B">0.73</span></td>
-<td style="text-align: right;"><span style="color:#C0392B">0.988</span></td>
-<td style="text-align: right;"><span style="color:#C0392B">0.792</span></td>
-<td style="text-align: right;"><span style="color:#C0392B">29 · 20</span></td>
+<td><span style="color:#C0392B">제안: <span class="math inline">\(\mathrm{IoU}(t)\)</span> · <span class="math inline">\(\mathrm{Gap}(t)\)</span> 두 곡선 MFPCA Chiou</span></td>
+<td style="text-align: right;"><span style="color:#C0392B"><strong>0.983</strong></span></td>
+<td style="text-align: right;"><span style="color:#C0392B"><strong>0.77</strong></span></td>
+<td style="text-align: right;"><span style="color:#C0392B"><strong>0.88</strong></span></td>
+<td style="text-align: right;"><span style="color:#C0392B"><strong>0.82</strong></span></td>
+<td style="text-align: right;"><span style="color:#C0392B"><strong>0.994</strong></span></td>
+<td style="text-align: right;"><span style="color:#C0392B"><strong>0.833</strong></span></td>
+<td style="text-align: right;"><span style="color:#C0392B">30 · 23</span></td>
 </tr>
 <tr class="even">
-<td><span style="color:#C0392B">제안: <span class="math inline">\(\mathrm{IoU}(t)\)</span> · <span class="math inline">\(\mathrm{Gap}(t)\)</span> 두 곡선 MFPCA Chiou<sup>b</sup></span></td>
-<td style="text-align: right;"><span style="color:#C0392B">0.968</span></td>
-<td style="text-align: right;"><span style="color:#C0392B">0.58</span></td>
-<td style="text-align: right;"><span style="color:#C0392B"><strong>0.96</strong></span></td>
-<td style="text-align: right;"><span style="color:#C0392B">0.72</span></td>
-<td style="text-align: right;"><span style="color:#C0392B"><strong>0.991</strong></span></td>
-<td style="text-align: right;"><span style="color:#C0392B">0.822</span></td>
-<td style="text-align: right;"><span style="color:#C0392B">43 · 25</span></td>
-</tr>
-<tr class="odd">
-<td><span style="color:#C0392B">제안: <span class="math inline">\(\mathrm{IoU}(t)\)</span> · <span class="math inline">\(\mathrm{Gap}(t)\)</span> 두 곡선 MFPCA Chiou<sup>c</sup></span></td>
-<td style="text-align: right;"><span style="color:#C0392B">0.968</span></td>
-<td style="text-align: right;"><span style="color:#C0392B">0.59</span></td>
-<td style="text-align: right;"><span style="color:#C0392B">0.88</span></td>
-<td style="text-align: right;"><span style="color:#C0392B">0.71</span></td>
-<td style="text-align: right;"><span style="color:#C0392B">0.990</span></td>
-<td style="text-align: right;"><span style="color:#C0392B">0.839</span></td>
-<td style="text-align: right;"><span style="color:#C0392B">39 · 23</span></td>
-</tr>
-<tr class="even">
-<td><span style="color:#C0392B">제안: <span class="math inline">\(\mathrm{IoU}(t)\)</span> · <span class="math inline">\(\mathrm{Gap}(t)\)</span> 두 곡선 MFPCA Chiou<sup>d</sup></span></td>
-<td style="text-align: right;"><span style="color:#C0392B">0.973</span></td>
-<td style="text-align: right;"><span style="color:#C0392B">0.64</span></td>
-<td style="text-align: right;"><span style="color:#C0392B">0.88</span></td>
-<td style="text-align: right;"><span style="color:#C0392B"><strong>0.74</strong></span></td>
-<td style="text-align: right;"><span style="color:#C0392B"><strong>0.991</strong></span></td>
-<td style="text-align: right;"><span style="color:#C0392B"><strong>0.856</strong></span></td>
-<td style="text-align: right;"><span style="color:#C0392B">36 · 23</span></td>
-</tr>
-<tr class="odd">
 <td><span class="math inline">\(\rho(t)\)</span> 펜 셋 C · E · H MFPCA Chiou</td>
 <td style="text-align: right;">0.970</td>
-<td style="text-align: right;">0.64</td>
-<td style="text-align: right;">0.69</td>
-<td style="text-align: right;">0.67</td>
-<td style="text-align: right;">0.977</td>
-<td style="text-align: right;">0.729</td>
-<td style="text-align: right;">28 · 18</td>
-</tr>
-<tr class="even">
-<td><span class="math inline">\(\rho(t)\)</span> 펜 C FPCA</td>
-<td style="text-align: right;">0.958</td>
-<td style="text-align: right;">0.51</td>
-<td style="text-align: right;">0.69</td>
-<td style="text-align: right;">0.59</td>
-<td style="text-align: right;">0.973</td>
-<td style="text-align: right;">0.533</td>
-<td style="text-align: right;">35 · 18</td>
-</tr>
-<tr class="odd">
-<td>기존: <span class="math inline">\(d_{\mathrm{E}}(t)=D(t)\)</span> FPCA</td>
-<td style="text-align: right;">0.924</td>
-<td style="text-align: right;">0.30</td>
-<td style="text-align: right;">0.54</td>
-<td style="text-align: right;">0.38</td>
-<td style="text-align: right;">0.920</td>
-<td style="text-align: right;">0.302</td>
-<td style="text-align: right;">47 · 14</td>
-</tr>
-<tr class="even">
-<td>기존: <span class="math inline">\(d_{\mathrm{DTW}}(t)\)</span> FPCA</td>
-<td style="text-align: right;">0.951</td>
-<td style="text-align: right;">0.46</td>
-<td style="text-align: right;">0.73</td>
-<td style="text-align: right;">0.57</td>
-<td style="text-align: right;">0.948</td>
-<td style="text-align: right;">0.441</td>
-<td style="text-align: right;">41 · 19</td>
-</tr>
-<tr class="odd">
-<td>기존: <span class="math inline">\(d_{\mathrm{F}}(t)\)</span> FPCA</td>
-<td style="text-align: right;">0.948</td>
-<td style="text-align: right;">0.44</td>
 <td style="text-align: right;">0.65</td>
-<td style="text-align: right;">0.52</td>
-<td style="text-align: right;">0.938</td>
-<td style="text-align: right;">0.391</td>
-<td style="text-align: right;">39 · 17</td>
-</tr>
-<tr class="even">
-<td>기존: <span class="math inline">\(d_{\mathrm{H}}(t)\)</span> FPCA</td>
-<td style="text-align: right;">0.942</td>
-<td style="text-align: right;">0.38</td>
-<td style="text-align: right;">0.50</td>
-<td style="text-align: right;">0.43</td>
-<td style="text-align: right;">0.935</td>
-<td style="text-align: right;">0.375</td>
-<td style="text-align: right;">34 · 13</td>
+<td style="text-align: right;">0.65</td>
+<td style="text-align: right;">0.65</td>
+<td style="text-align: right;">0.986</td>
+<td style="text-align: right;">0.750</td>
+<td style="text-align: right;">26 · 17</td>
 </tr>
 <tr class="odd">
-<td>확장된 TPT 평균(행렬)</td>
-<td style="text-align: right;">0.932</td>
-<td style="text-align: right;">0.27</td>
-<td style="text-align: right;">0.31</td>
-<td style="text-align: right;">0.29</td>
-<td style="text-align: right;">0.780</td>
-<td style="text-align: right;">0.263</td>
-<td style="text-align: right;">30 · 8</td>
+<td><span class="math inline">\(\rho(t)\)</span> 펜 C FPCA</td>
+<td style="text-align: right;">0.959</td>
+<td style="text-align: right;">0.53</td>
+<td style="text-align: right;">0.73</td>
+<td style="text-align: right;">0.61</td>
+<td style="text-align: right;">0.976</td>
+<td style="text-align: right;">0.571</td>
+<td style="text-align: right;">36 · 19</td>
 </tr>
 <tr class="even">
-<td>확장된 TPT 최댓값(행렬)</td>
-<td style="text-align: right;">0.777</td>
-<td style="text-align: right;">0.03</td>
-<td style="text-align: right;">0.12</td>
-<td style="text-align: right;">0.04</td>
-<td style="text-align: right;">0.497</td>
-<td style="text-align: right;">0.045</td>
-<td style="text-align: right;">112 · 3</td>
-</tr>
-<tr class="odd">
-<td>확장된 TPT 최솟값(행렬)</td>
-<td style="text-align: right;">0.924</td>
-<td style="text-align: right;">0.23</td>
-<td style="text-align: right;">0.31</td>
-<td style="text-align: right;">0.26</td>
-<td style="text-align: right;">0.810</td>
-<td style="text-align: right;">0.236</td>
-<td style="text-align: right;">35 · 8</td>
-</tr>
-<tr class="even">
-<td>기존: 유클리드(행렬)</td>
-<td style="text-align: right;">0.914</td>
-<td style="text-align: right;">0.16</td>
-<td style="text-align: right;">0.23</td>
-<td style="text-align: right;">0.19</td>
-<td style="text-align: right;">0.726</td>
-<td style="text-align: right;">0.197</td>
-<td style="text-align: right;">37 · 6</td>
-</tr>
-<tr class="odd">
-<td>기존: DTW(행렬)</td>
+<td>기존: <span class="math inline">\(d_{\mathrm{E}}(t)=D(t)\)</span> FPCA</td>
+<td style="text-align: right;">0.929</td>
+<td style="text-align: right;">0.32</td>
+<td style="text-align: right;">0.54</td>
+<td style="text-align: right;">0.40</td>
 <td style="text-align: right;">0.939</td>
-<td style="text-align: right;">0.19</td>
-<td style="text-align: right;">0.12</td>
-<td style="text-align: right;">0.14</td>
-<td style="text-align: right;">0.732</td>
-<td style="text-align: right;">0.163</td>
-<td style="text-align: right;">16 · 3</td>
-</tr>
-<tr class="even">
-<td>기존: 이산 프레셰(행렬)</td>
-<td style="text-align: right;">0.909</td>
-<td style="text-align: right;">0.18</td>
-<td style="text-align: right;">0.31</td>
-<td style="text-align: right;">0.23</td>
-<td style="text-align: right;">0.734</td>
-<td style="text-align: right;">0.180</td>
-<td style="text-align: right;">44 · 8</td>
+<td style="text-align: right;">0.315</td>
+<td style="text-align: right;">44 · 14</td>
 </tr>
 <tr class="odd">
-<td>기존: 하우스도르프(행렬)</td>
-<td style="text-align: right;">0.893</td>
-<td style="text-align: right;">0.15</td>
-<td style="text-align: right;">0.31</td>
+<td>기존: <span class="math inline">\(d_{\mathrm{DTW}}(t)\)</span> FPCA</td>
+<td style="text-align: right;">0.942</td>
+<td style="text-align: right;">0.40</td>
+<td style="text-align: right;">0.62</td>
+<td style="text-align: right;">0.48</td>
+<td style="text-align: right;">0.963</td>
+<td style="text-align: right;">0.447</td>
+<td style="text-align: right;">40 · 16</td>
+</tr>
+<tr class="even">
+<td>기존: <span class="math inline">\(d_{\mathrm{F}}(t)\)</span> FPCA</td>
+<td style="text-align: right;">0.946</td>
+<td style="text-align: right;">0.42</td>
+<td style="text-align: right;">0.62</td>
+<td style="text-align: right;">0.50</td>
+<td style="text-align: right;">0.942</td>
+<td style="text-align: right;">0.384</td>
+<td style="text-align: right;">38 · 16</td>
+</tr>
+<tr class="odd">
+<td>기존: <span class="math inline">\(d_{\mathrm{H}}(t)\)</span> FPCA</td>
+<td style="text-align: right;">0.948</td>
+<td style="text-align: right;">0.43</td>
+<td style="text-align: right;">0.58</td>
+<td style="text-align: right;">0.49</td>
+<td style="text-align: right;">0.946</td>
+<td style="text-align: right;">0.377</td>
+<td style="text-align: right;">35 · 15</td>
+</tr>
+<tr class="even">
+<td>확장된 TPT 평균(행렬)</td>
+<td style="text-align: right;">0.937</td>
+<td style="text-align: right;">0.33</td>
+<td style="text-align: right;">0.42</td>
+<td style="text-align: right;">0.37</td>
+<td style="text-align: right;">0.805</td>
+<td style="text-align: right;">0.305</td>
+<td style="text-align: right;">33 · 11</td>
+</tr>
+<tr class="odd">
+<td>확장된 TPT 최댓값(행렬)</td>
+<td style="text-align: right;">0.854</td>
+<td style="text-align: right;">0.05</td>
+<td style="text-align: right;">0.12</td>
+<td style="text-align: right;">0.07</td>
+<td style="text-align: right;">0.647</td>
+<td style="text-align: right;">0.105</td>
+<td style="text-align: right;">66 · 3</td>
+</tr>
+<tr class="even">
+<td>확장된 TPT 최솟값(행렬)</td>
+<td style="text-align: right;">0.898</td>
+<td style="text-align: right;">0.21</td>
+<td style="text-align: right;">0.46</td>
+<td style="text-align: right;">0.29</td>
+<td style="text-align: right;">0.810</td>
+<td style="text-align: right;">0.247</td>
+<td style="text-align: right;">58 · 12</td>
+</tr>
+<tr class="odd">
+<td>기존: 유클리드(행렬)</td>
+<td style="text-align: right;">0.890</td>
 <td style="text-align: right;">0.20</td>
-<td style="text-align: right;">0.759</td>
-<td style="text-align: right;">0.178</td>
-<td style="text-align: right;">53 · 8</td>
+<td style="text-align: right;">0.50</td>
+<td style="text-align: right;">0.29</td>
+<td style="text-align: right;">0.740</td>
+<td style="text-align: right;">0.197</td>
+<td style="text-align: right;">65 · 13</td>
+</tr>
+<tr class="even">
+<td>기존: DTW(행렬)</td>
+<td style="text-align: right;">0.866</td>
+<td style="text-align: right;">0.12</td>
+<td style="text-align: right;">0.31</td>
+<td style="text-align: right;">0.17</td>
+<td style="text-align: right;">0.794</td>
+<td style="text-align: right;">0.177</td>
+<td style="text-align: right;">69 · 8</td>
+</tr>
+<tr class="odd">
+<td>기존: 이산 프레셰(행렬)</td>
+<td style="text-align: right;">0.904</td>
+<td style="text-align: right;">0.17</td>
+<td style="text-align: right;">0.31</td>
+<td style="text-align: right;">0.22</td>
+<td style="text-align: right;">0.690</td>
+<td style="text-align: right;">0.168</td>
+<td style="text-align: right;">47 · 8</td>
+</tr>
+<tr class="even">
+<td>기존: 하우스도르프(행렬)</td>
+<td style="text-align: right;">0.914</td>
+<td style="text-align: right;">0.20</td>
+<td style="text-align: right;">0.31</td>
+<td style="text-align: right;">0.24</td>
+<td style="text-align: right;">0.697</td>
+<td style="text-align: right;">0.148</td>
+<td style="text-align: right;">41 · 8</td>
 </tr>
 </tbody>
 </table>
