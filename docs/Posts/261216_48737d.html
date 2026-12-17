@@ -220,7 +220,7 @@ window.Quarto = {
 <p><code>-</code> 현재는 논문 방향과 초기 결과가 어느 정도 정리되었음. 방법은 아래와 같음.</p>
 <ol type="1">
 <li>TPT를 궤적 + 시간으로 확장한다. 기존 TPT는 1차원 시계열 <span class="math inline">\(z_t\)</span> 에 대한 것이었고, 이를 궤적 <span class="math inline">\((x_t,y_t)\)</span> 에 시간 <span class="math inline">\(t\)</span> 를 더한 <span class="math inline">\((x_t,y_t,t)\)</span> 로 넓힌다.</li>
-<li>확장된 TPT로 항적 간의 유사도를 측정한다.</li>
+<li>확장된 TPT(extended TPT, 이하 eTPT)로 항적 간의 유사도를 측정한다.</li>
 <li>2의 결과를 이용하여 군집이나 분류를 수행한다.</li>
 </ol>
 </section>
@@ -305,7 +305,7 @@ window.Quarto = {
 <h1>4. 유사도 측정 I</h1>
 <p><code>-</code> 원래 계획: 유사도 행렬</p>
 <ul>
-<li>확장된 TPT로 구한 유사도 곡선 <span class="math inline">\(\rho(t)\)</span> 를 한 값으로 요약하여(평균 · 최댓값 등) 항적 쌍마다 유사도를 한 값으로 정리하고, 이를 이용한 새로운 유사도 행렬을 제안함(4.1).</li>
+<li>eTPT로 구한 유사도 곡선 <span class="math inline">\(\rho(t)\)</span> 를 한 값으로 요약하여(평균 · 최댓값 등) 항적 쌍마다 유사도를 한 값으로 정리하고, 이를 이용한 새로운 유사도 행렬을 제안함(4.1).</li>
 <li>기존 방법으로도 유사도 행렬을 구해 비교함(4.2).</li>
 <li>제안한 행렬의 성능이 더 좋을 것으로 기대하였음. (그러나 결과가 그렇게 좋진 않았음 · 4.3)</li>
 </ul>
@@ -325,21 +325,21 @@ window.Quarto = {
 <p>단, <span class="math inline">\(t=1,\dots,T\)</span> 는 두 배가 함께 관측된 창의 시작 시각에 차례로 붙인 번호임(그림7 에서는 <span class="math inline">\(-1\)</span> 시간부터 <span class="math inline">\(+1\)</span> 시간까지 1분 간격 · <span class="math inline">\(T=121\)</span>).</p>
 <section id="제안하는-방법1" class="level2">
 <h2 class="anchored" data-anchor-id="제안하는-방법1">4.1 제안하는 방법1</h2>
-<p><code>-</code> 확장된 TPT로 구한 유사도 행렬 (평균)</p>
+<p><code>-</code> eTPT로 구한 유사도 행렬 (평균)</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
 <p><img src="attachments/261216_48737d_09.png" class="img-fluid figure-img" style="width:68.0%"></p>
-<figcaption>그림8: 확장된 TPT(TypeC)로 잰 항적 쌍 유사도 — 함께 관측된 창의 <span class="math inline">\(\rho_t^\tau\)</span> 평균(<span class="math inline">\(\tau\)</span> = 2.25시간). 왼쪽은 실제, 오른쪽은 이상적인 경우(같은 시기 쌍 1 · 다른 시기 쌍 −1)입니다. 배 순서는 전쟁전 565척 → 전쟁후 26척(검은 선)이고, 회색은 함께 관측된 창이 없는 쌍입니다. <span class="math inline">\(\tau\)</span> 는 배 하나 빼기 안에서 가장 자주 고른 값입니다.</figcaption>
+<figcaption>그림8: eTPT(TypeC)로 잰 항적 쌍 유사도 — 함께 관측된 창의 <span class="math inline">\(\rho_t^\tau\)</span> 평균(<span class="math inline">\(\tau\)</span> = 2.25시간). 왼쪽은 실제, 오른쪽은 이상적인 경우(같은 시기 쌍 1 · 다른 시기 쌍 −1)입니다. 배 순서는 전쟁전 565척 → 전쟁후 26척(검은 선)이고, 회색은 함께 관측된 창이 없는 쌍입니다. <span class="math inline">\(\tau\)</span> 는 배 하나 빼기 안에서 가장 자주 고른 값입니다.</figcaption>
 </figure>
 </div>
-<p><code>-</code> 확장된 TPT로 구한 유사도 행렬 (최댓값)</p>
+<p><code>-</code> eTPT로 구한 유사도 행렬 (최댓값)</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
 <p><img src="attachments/261216_48737d_10.png" class="img-fluid figure-img" style="width:68.0%"></p>
 <figcaption>그림9: 그림8 과 같은 꼴로, 함께 관측된 창의 <span class="math inline">\(\rho_t^\tau\)</span> 최댓값(<span class="math inline">\(\tau\)</span> = 5.5시간).</figcaption>
 </figure>
 </div>
-<p><code>-</code> 확장된 TPT로 구한 유사도 행렬 (최솟값)</p>
+<p><code>-</code> eTPT로 구한 유사도 행렬 (최솟값)</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
 <p><img src="attachments/261216_48737d_11.png" class="img-fluid figure-img" style="width:68.0%"></p>
@@ -438,11 +438,11 @@ window.Quarto = {
 </section>
 <section id="과-4.2의-비교" class="level2">
 <h2 class="anchored" data-anchor-id="과-4.2의-비교">4.3 4.1과 4.2의 비교</h2>
-<p><code>-</code> 기존의 방법과 확장된 TPT 3개의 결과를 모두 비교함.</p>
+<p><code>-</code> 기존의 방법과 eTPT 3개의 결과를 모두 비교함.</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
 <p><img src="attachments/261216_48737d_19.png" class="img-fluid figure-img" style="width:72.0%"></p>
-<figcaption>그림18: 591척 거리 행렬 — 이상적인 경우(같은 시기 쌍은 가깝고 다른 시기 쌍은 멂) · 기존 네 거리(유클리드 · DTW · 이산 프레셰 · 하우스도르프) · 확장된 TPT 셋(평균 · 최댓값 · 최솟값, <span class="math inline">\(1-\rho\)</span>).</figcaption>
+<figcaption>그림18: 591척 거리 행렬 — 이상적인 경우(같은 시기 쌍은 가깝고 다른 시기 쌍은 멂) · 기존 네 거리(유클리드 · DTW · 이산 프레셰 · 하우스도르프) · eTPT 셋(평균 · 최댓값 · 최솟값, <span class="math inline">\(1-\rho\)</span>).</figcaption>
 </figure>
 </div>
 <p><code>-</code> 거리 행렬 · 유사도 행렬이 얼마나 좋은지를 가늠하는 지표로, 6절과 같은 분류기의 분류 결과를 살펴보았음(배 하나 빼기로 잼 · 배 분류는 6.1 의 Step 5 · <span class="math inline">\(\tau\)</span> 와 임계는 방법마다 그 안에서 고름).</p>
@@ -459,7 +459,7 @@ window.Quarto = {
 </colgroup>
 <thead>
 <tr class="header">
-<th>방법</th>
+<th>방법론</th>
 <th style="text-align: right;">ACC</th>
 <th style="text-align: right;">PRE</th>
 <th style="text-align: right;">REC</th>
@@ -470,7 +470,7 @@ window.Quarto = {
 </thead>
 <tbody>
 <tr class="odd">
-<td>확장된 TPT 평균</td>
+<td>eTPT(TypeC) · <span class="math inline">\(\rho\)</span> 평균 · 행렬</td>
 <td style="text-align: right;"><strong>0.937</strong></td>
 <td style="text-align: right;"><strong>0.33</strong></td>
 <td style="text-align: right;">0.42</td>
@@ -479,7 +479,7 @@ window.Quarto = {
 <td style="text-align: right;"><strong>0.305</strong></td>
 </tr>
 <tr class="even">
-<td>확장된 TPT 최댓값</td>
+<td>eTPT(TypeC) · <span class="math inline">\(\rho\)</span> 최댓값 · 행렬</td>
 <td style="text-align: right;">0.854</td>
 <td style="text-align: right;">0.05</td>
 <td style="text-align: right;">0.12</td>
@@ -488,7 +488,7 @@ window.Quarto = {
 <td style="text-align: right;">0.105</td>
 </tr>
 <tr class="odd">
-<td>확장된 TPT 최솟값(<span class="math inline">\(d_\tau=1-\min_t\rho_t^\tau\)</span>)</td>
+<td>eTPT(TypeC) · <span class="math inline">\(\rho\)</span> 최솟값 · 행렬</td>
 <td style="text-align: right;">0.898</td>
 <td style="text-align: right;">0.21</td>
 <td style="text-align: right;">0.46</td>
@@ -497,7 +497,7 @@ window.Quarto = {
 <td style="text-align: right;">0.247</td>
 </tr>
 <tr class="even">
-<td>기존: 유클리드</td>
+<td>유클리드 · 거리 · 행렬</td>
 <td style="text-align: right;">0.890</td>
 <td style="text-align: right;">0.20</td>
 <td style="text-align: right;"><strong>0.50</strong></td>
@@ -506,7 +506,7 @@ window.Quarto = {
 <td style="text-align: right;">0.197</td>
 </tr>
 <tr class="odd">
-<td>기존: DTW</td>
+<td>DTW · 거리 · 행렬</td>
 <td style="text-align: right;">0.866</td>
 <td style="text-align: right;">0.12</td>
 <td style="text-align: right;">0.31</td>
@@ -515,7 +515,7 @@ window.Quarto = {
 <td style="text-align: right;">0.177</td>
 </tr>
 <tr class="even">
-<td>기존: 이산 프레셰</td>
+<td>이산 프레셰 · 거리 · 행렬</td>
 <td style="text-align: right;">0.904</td>
 <td style="text-align: right;">0.17</td>
 <td style="text-align: right;">0.31</td>
@@ -524,7 +524,7 @@ window.Quarto = {
 <td style="text-align: right;">0.168</td>
 </tr>
 <tr class="odd">
-<td>기존: 하우스도르프</td>
+<td>하우스도르프 · 거리 · 행렬</td>
 <td style="text-align: right;">0.914</td>
 <td style="text-align: right;">0.20</td>
 <td style="text-align: right;">0.31</td>
@@ -534,13 +534,13 @@ window.Quarto = {
 </tr>
 </tbody>
 </table>
-<p><code>-</code> 결과가 나쁜 건 아니지만 썩 만족스럽지 않음. 확장된 TPT의 성능이 다소 우위에 있으나 전체적인 성능 자체가 안 좋아서 논문에 사용할 수 없음.</p>
+<p><code>-</code> 결과가 나쁜 건 아니지만 썩 만족스럽지 않음. eTPT의 성능이 다소 우위에 있으나 전체적인 성능 자체가 안 좋아서 논문에 사용할 수 없음.</p>
 </section>
 </section>
 <section id="유사도-측정-ii" class="level1">
 <h1>5. 유사도 측정 II</h1>
 <p><code>-</code> 4.2에서 소개된 기존 방법은 두 항적의 유사도를 값 하나로 요약함(<span class="math inline">\(t\)</span> 를 고려하지 않기 때문).</p>
-<p><code>-</code> 확장된 TPT는 <span class="math inline">\(t\)</span> 에 따라 유사도가 변하는 정보를 담을 수 있음(즉 <span class="math inline">\(\rho\)</span> 를 각 <span class="math inline">\(t\)</span> 마다 정의할 수 있다는 장점이 있음). 하지만 4.1에서는 이러한 장점을 전혀 활용하지 못했는데 그 이유는 아래와 같이 요약된 통계량만 분석에 활용했기 때문</p>
+<p><code>-</code> eTPT는 <span class="math inline">\(t\)</span> 에 따라 유사도가 변하는 정보를 담을 수 있음(즉 <span class="math inline">\(\rho\)</span> 를 각 <span class="math inline">\(t\)</span> 마다 정의할 수 있다는 장점이 있음). 하지만 4.1에서는 이러한 장점을 전혀 활용하지 못했는데 그 이유는 아래와 같이 요약된 통계량만 분석에 활용했기 때문</p>
 <ul>
 <li><span class="math inline">\(\bar\rho=\frac{1}{T}\sum_{t=1}^{T}\rho(t)\)</span></li>
 <li><span class="math inline">\(\rho_{\max}=\max_{1\le t\le T}\rho(t)\)</span></li>
@@ -563,7 +563,7 @@ window.Quarto = {
 <p><code>-</code> 과정(많이 압축된 서술임. Step 1 · 2 정도만 고정이고 나머지 과정은 수시로 바뀜. 어느 정도 안정화되면 자세히 서술할 예정임)</p>
 <ul>
 <li><strong>Step 1.</strong> 쌍 만들기: 배 <span class="math inline">\(n\)</span>척에서 쌍 <span class="math inline">\(n(n-1)/2\)</span>개를 만듦. 쌍의 참 클래스는 (1) 정상–정상 (2) 정상–비정상 (3) 비정상–비정상 가운데 하나임.</li>
-<li><strong>Step 2.</strong> 쌍 유사도 곡선(제안 · 확장된 TPT): 쌍마다 두 항적 위로 창 <span class="math inline">\([t,t+\tau]\)</span> 를 옮기며 <span class="math inline">\(\mathrm{IoU}(t)\)</span> · <span class="math inline">\(\mathrm{Gap}(t)\)</span> 를 구함(창이 두 배 모두의 보고 구간 안일 때만 잼 · <span class="math inline">\(\tau\)</span> = 0.25–6시간 15분 간격 24개). 이것을 모든 쌍에 되풀이해 곡선 다발을 얻음.</li>
+<li><strong>Step 2.</strong> 쌍 유사도 곡선(제안 · eTPT): 쌍마다 두 항적 위로 창 <span class="math inline">\([t,t+\tau]\)</span> 를 옮기며 <span class="math inline">\(\mathrm{IoU}(t)\)</span> · <span class="math inline">\(\mathrm{Gap}(t)\)</span> 를 구함(창이 두 배 모두의 보고 구간 안일 때만 잼 · <span class="math inline">\(\tau\)</span> = 0.25–6시간 15분 간격 24개). 이것을 모든 쌍에 되풀이해 곡선 다발을 얻음.</li>
 <li><strong>Step 3.</strong> 쌍 분류 모델(분류의 전처리): 곡선이 쌍마다 다른 자리에서 끊기므로 두 곡선을 함께 MFPCA(multivariate functional principal component analysis · Chiou 방식)로 줄여 쌍마다 점수를 얻고(부분 관측 곡선용 PACE(principal analysis by conditional expectation) · 누적 분산 95%), 한쪽 배(앵커)의 정답을 알 때 다른 쪽이 앵커와 같은 쪽인지를 맞히는 2-클래스 로지스틱 분류기 둘(앵커가 정상이면 NN(정상–정상) 대 NA(정상–비정상), 비정상이면 AA(비정상–비정상) 대 NA · 각각 클래스 무게 균형)로 쌍마다 로그 오즈 <span class="math inline">\(\ell_{ij}\)</span>(배 <span class="math inline">\(i\)</span> 가 비정상일 쪽)를 얻음.</li>
 <li><strong>Step 4.</strong> 쌍 판정 모으기: 배 <span class="math inline">\(i\)</span> 를 정답을 아는 다른 배 <span class="math inline">\(j\)</span> 들과 짝지어 얻은 <span class="math inline">\(\ell_{ij}\)</span> 를 평균 냄 — <span class="math inline">\(\bar\ell_i=\frac{1}{n_i}\sum_j \ell_{ij}\)</span>(<span class="math inline">\(n_i\)</span>: 배 <span class="math inline">\(i\)</span> 가 낀 쌍의 수).</li>
 <li><strong>Step 5.</strong> 배 분류: <span class="math inline">\(\bar\ell_i\)</span> 가 임계 <span class="math inline">\(c\)</span> 보다 크면 비정상으로 판정함.</li>
@@ -577,7 +577,7 @@ window.Quarto = {
 <p><code>-</code> 제안한 알고리즘의 성능은 매우 좋은 편임. 어떠한 기믹이 성능을 좋게 만드는가? Step별로 기여를 살펴보자.</p>
 <ul>
 <li>Step 1과 Step 3은 전쟁 이후의 적은 샘플(항적 26개)을 보완하는 트릭임. 실제로 전쟁후 항적(비정상 항적)은 26개에 불과하지만, 두 항적을 비교한 쌍을 샘플로 만들면 전체 샘플 <span class="math inline">\(n=591\)</span>(정상 항적 565 · 비정상 항적 26)이 쌍 <span class="math inline">\(n(n-1)/2=174{,}345\)</span>개(정상–정상 159,330 · 정상–비정상 14,690 · 비정상–비정상 325)로 바뀜. 즉 비정상 항적 하나마다 정상 항적 565개와 얼마나 다른지 하나하나 비교하면서 데이터를 남김없이 살펴보는 셈임.</li>
-<li>Step 2는 TPT를 적용하는 과정임. 확장된 TPT는 두 항적이 각 <span class="math inline">\(t\)</span> 마다 얼마나 비슷한지(<span class="math inline">\(\mathrm{IoU}(t)\)</span>)와 얼마나 비슷하지 않은지(<span class="math inline">\(\mathrm{Gap}(t)\)</span>)를 동시에 예민하게 측정함. 즉 이 논문의 메인 기여는 해석하기 어려운 주어진 자료 <span class="math inline">\((t,X_t,Y_t)\)</span> 를 거의 정보 손실 없이 좀 더 다루기 쉬운 <span class="math inline">\((t,\mathrm{IoU}(t))\)</span>, <span class="math inline">\((t,\mathrm{Gap}(t))\)</span> 와 같은 형태로 변환하는 데 있음.</li>
+<li>Step 2는 TPT를 적용하는 과정임. eTPT는 두 항적이 각 <span class="math inline">\(t\)</span> 마다 얼마나 비슷한지(<span class="math inline">\(\mathrm{IoU}(t)\)</span>)와 얼마나 비슷하지 않은지(<span class="math inline">\(\mathrm{Gap}(t)\)</span>)를 동시에 예민하게 측정함. 즉 이 논문의 메인 기여는 해석하기 어려운 주어진 자료 <span class="math inline">\((t,X_t,Y_t)\)</span> 를 거의 정보 손실 없이 좀 더 다루기 쉬운 <span class="math inline">\((t,\mathrm{IoU}(t))\)</span>, <span class="math inline">\((t,\mathrm{Gap}(t))\)</span> 와 같은 형태로 변환하는 데 있음.</li>
 <li>Step 3은 2-클래스 분류를 하는 과정임(앵커의 정답을 알 때 상대가 앵커와 같은 쪽인지). 이 분류기의 결과가 Step 4-5에 거의 그대로 쓰이므로 이 분류기의 성능이 매우 중요함.
 <ul>
 <li>그런데 사실 좀 틀려도 괜찮음.</li>
@@ -607,7 +607,7 @@ window.Quarto = {
 </colgroup>
 <thead>
 <tr class="header">
-<th>곡선</th>
+<th>방법론</th>
 <th style="text-align: right;">ACC</th>
 <th style="text-align: right;">PRE</th>
 <th style="text-align: right;">REC</th>
@@ -618,7 +618,7 @@ window.Quarto = {
 </thead>
 <tbody>
 <tr class="odd">
-<td><span style="color:#C0392B">제안: <span class="math inline">\(\mathrm{IoU}(t)\)</span> · <span class="math inline">\(\mathrm{Gap}(t)\)</span> 두 곡선 MFPCA Chiou</span></td>
+<td><span style="color:#C0392B">eTPT(TypeC) · <span class="math inline">\(\mathrm{IoU}(t)\)</span>, <span class="math inline">\(\mathrm{Gap}(t)\)</span> · MFPCA</span></td>
 <td style="text-align: right;"><span style="color:#C0392B"><strong>0.983</strong></span></td>
 <td style="text-align: right;"><span style="color:#C0392B"><strong>0.77</strong></span></td>
 <td style="text-align: right;"><span style="color:#C0392B"><strong>0.88</strong></span></td>
@@ -627,7 +627,7 @@ window.Quarto = {
 <td style="text-align: right;"><span style="color:#C0392B"><strong>0.833</strong></span></td>
 </tr>
 <tr class="even">
-<td><span class="math inline">\(\rho(t)\)</span> 펜 셋 C · E · H MFPCA Chiou</td>
+<td>eTPT(TypeC,E,H) · <span class="math inline">\(\rho(t)\)</span> · MFPCA</td>
 <td style="text-align: right;">0.970</td>
 <td style="text-align: right;">0.65</td>
 <td style="text-align: right;">0.65</td>
@@ -636,7 +636,7 @@ window.Quarto = {
 <td style="text-align: right;">0.750</td>
 </tr>
 <tr class="odd">
-<td><span class="math inline">\(\rho(t)\)</span> 펜 C FPCA</td>
+<td>eTPT(TypeC) · <span class="math inline">\(\rho(t)\)</span> · FPCA</td>
 <td style="text-align: right;">0.959</td>
 <td style="text-align: right;">0.53</td>
 <td style="text-align: right;">0.73</td>
@@ -645,7 +645,7 @@ window.Quarto = {
 <td style="text-align: right;">0.571</td>
 </tr>
 <tr class="even">
-<td>기존: <span class="math inline">\(d_{\mathrm{E}}(t)=D(t)\)</span> FPCA</td>
+<td>유클리드 · <span class="math inline">\(d_{\mathrm{E}}(t)\)</span> · FPCA</td>
 <td style="text-align: right;">0.929</td>
 <td style="text-align: right;">0.32</td>
 <td style="text-align: right;">0.54</td>
@@ -654,7 +654,7 @@ window.Quarto = {
 <td style="text-align: right;">0.315</td>
 </tr>
 <tr class="odd">
-<td>기존: <span class="math inline">\(d_{\mathrm{DTW}}(t)\)</span> FPCA</td>
+<td>DTW · <span class="math inline">\(d_{\mathrm{DTW}}(t)\)</span> · FPCA</td>
 <td style="text-align: right;">0.942</td>
 <td style="text-align: right;">0.40</td>
 <td style="text-align: right;">0.62</td>
@@ -663,7 +663,7 @@ window.Quarto = {
 <td style="text-align: right;">0.447</td>
 </tr>
 <tr class="even">
-<td>기존: <span class="math inline">\(d_{\mathrm{F}}(t)\)</span> FPCA</td>
+<td>이산 프레셰 · <span class="math inline">\(d_{\mathrm{F}}(t)\)</span> · FPCA</td>
 <td style="text-align: right;">0.946</td>
 <td style="text-align: right;">0.42</td>
 <td style="text-align: right;">0.62</td>
@@ -672,7 +672,7 @@ window.Quarto = {
 <td style="text-align: right;">0.384</td>
 </tr>
 <tr class="odd">
-<td>기존: <span class="math inline">\(d_{\mathrm{H}}(t)\)</span> FPCA</td>
+<td>하우스도르프 · <span class="math inline">\(d_{\mathrm{H}}(t)\)</span> · FPCA</td>
 <td style="text-align: right;">0.948</td>
 <td style="text-align: right;">0.43</td>
 <td style="text-align: right;">0.58</td>
@@ -681,7 +681,7 @@ window.Quarto = {
 <td style="text-align: right;">0.377</td>
 </tr>
 <tr class="even">
-<td>확장된 TPT 평균(행렬)</td>
+<td>eTPT(TypeC) · <span class="math inline">\(\rho\)</span> 평균 · 행렬</td>
 <td style="text-align: right;">0.937</td>
 <td style="text-align: right;">0.33</td>
 <td style="text-align: right;">0.42</td>
@@ -690,7 +690,7 @@ window.Quarto = {
 <td style="text-align: right;">0.305</td>
 </tr>
 <tr class="odd">
-<td>확장된 TPT 최댓값(행렬)</td>
+<td>eTPT(TypeC) · <span class="math inline">\(\rho\)</span> 최댓값 · 행렬</td>
 <td style="text-align: right;">0.854</td>
 <td style="text-align: right;">0.05</td>
 <td style="text-align: right;">0.12</td>
@@ -699,7 +699,7 @@ window.Quarto = {
 <td style="text-align: right;">0.105</td>
 </tr>
 <tr class="even">
-<td>확장된 TPT 최솟값(행렬)</td>
+<td>eTPT(TypeC) · <span class="math inline">\(\rho\)</span> 최솟값 · 행렬</td>
 <td style="text-align: right;">0.898</td>
 <td style="text-align: right;">0.21</td>
 <td style="text-align: right;">0.46</td>
@@ -708,7 +708,7 @@ window.Quarto = {
 <td style="text-align: right;">0.247</td>
 </tr>
 <tr class="odd">
-<td>기존: 유클리드(행렬)</td>
+<td>유클리드 · 거리 · 행렬</td>
 <td style="text-align: right;">0.890</td>
 <td style="text-align: right;">0.20</td>
 <td style="text-align: right;">0.50</td>
@@ -717,7 +717,7 @@ window.Quarto = {
 <td style="text-align: right;">0.197</td>
 </tr>
 <tr class="even">
-<td>기존: DTW(행렬)</td>
+<td>DTW · 거리 · 행렬</td>
 <td style="text-align: right;">0.866</td>
 <td style="text-align: right;">0.12</td>
 <td style="text-align: right;">0.31</td>
@@ -726,7 +726,7 @@ window.Quarto = {
 <td style="text-align: right;">0.177</td>
 </tr>
 <tr class="odd">
-<td>기존: 이산 프레셰(행렬)</td>
+<td>이산 프레셰 · 거리 · 행렬</td>
 <td style="text-align: right;">0.904</td>
 <td style="text-align: right;">0.17</td>
 <td style="text-align: right;">0.31</td>
@@ -735,7 +735,7 @@ window.Quarto = {
 <td style="text-align: right;">0.168</td>
 </tr>
 <tr class="even">
-<td>기존: 하우스도르프(행렬)</td>
+<td>하우스도르프 · 거리 · 행렬</td>
 <td style="text-align: right;">0.914</td>
 <td style="text-align: right;">0.20</td>
 <td style="text-align: right;">0.31</td>
