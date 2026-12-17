@@ -301,8 +301,8 @@ window.Quarto = {
 <h2 class="anchored" data-anchor-id="이론">3.2 이론</h2>
 </section>
 </section>
-<section id="유사도-측정-i" class="level1">
-<h1>4. 유사도 측정 I</h1>
+<section id="유사도-측정-i-스칼라-버전" class="level1">
+<h1>4. 유사도 측정 I: 스칼라 버전</h1>
 <p><code>-</code> 원래 계획: 유사도 행렬</p>
 <ul>
 <li>eTPT로 구한 유사도 곡선 <span class="math inline">\(\rho(t)\)</span> 를 한 값으로 요약하여(평균 · 최댓값 등) 항적 쌍마다 유사도를 한 값으로 정리하고, 이를 이용한 새로운 유사도 행렬을 제안함(4.1).</li>
@@ -537,8 +537,8 @@ window.Quarto = {
 <p><code>-</code> 결과가 나쁜 건 아니지만 썩 만족스럽지 않음. eTPT의 성능이 다소 우위에 있으나 전체적인 성능 자체가 안 좋아서 논문에 사용할 수 없음.</p>
 </section>
 </section>
-<section id="유사도-측정-ii" class="level1">
-<h1>5. 유사도 측정 II</h1>
+<section id="유사도-측정-ii-함수-버전" class="level1">
+<h1>5. 유사도 측정 II: 함수 버전</h1>
 <p><code>-</code> 4.2에서 소개된 기존 방법은 두 항적의 유사도를 값 하나로 요약함(<span class="math inline">\(t\)</span> 를 고려하지 않기 때문).</p>
 <p><code>-</code> eTPT는 <span class="math inline">\(t\)</span> 에 따라 유사도가 변하는 정보를 담을 수 있음(즉 <span class="math inline">\(\rho\)</span> 를 각 <span class="math inline">\(t\)</span> 마다 정의할 수 있다는 장점이 있음). 하지만 4.1에서는 이러한 장점을 전혀 활용하지 못했는데 그 이유는 아래와 같이 요약된 통계량만 분석에 활용했기 때문</p>
 <ul>
@@ -618,6 +618,15 @@ window.Quarto = {
 </thead>
 <tbody>
 <tr class="odd">
+<td><strong>함수</strong> (쌍마다 시각에 따른 곡선)</td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="even">
 <td><span style="color:#C0392B">eTPT(TypeC) · <span class="math inline">\(\mathrm{IoU}(t)\)</span>, <span class="math inline">\(\mathrm{Gap}(t)\)</span> · MFPCA</span></td>
 <td style="text-align: right;"><span style="color:#C0392B"><strong>0.983</strong></span></td>
 <td style="text-align: right;"><span style="color:#C0392B"><strong>0.77</strong></span></td>
@@ -626,7 +635,7 @@ window.Quarto = {
 <td style="text-align: right;"><span style="color:#C0392B"><strong>0.994</strong></span></td>
 <td style="text-align: right;"><span style="color:#C0392B"><strong>0.833</strong></span></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>eTPT(TypeC,E,H) · <span class="math inline">\(\rho(t)\)</span> · MFPCA</td>
 <td style="text-align: right;">0.970</td>
 <td style="text-align: right;">0.65</td>
@@ -635,7 +644,7 @@ window.Quarto = {
 <td style="text-align: right;">0.986</td>
 <td style="text-align: right;">0.750</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>eTPT(TypeC) · <span class="math inline">\(\rho(t)\)</span> · FPCA</td>
 <td style="text-align: right;">0.959</td>
 <td style="text-align: right;">0.53</td>
@@ -644,7 +653,7 @@ window.Quarto = {
 <td style="text-align: right;">0.976</td>
 <td style="text-align: right;">0.571</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>유클리드 · <span class="math inline">\(d_{\mathrm{E}}(t)\)</span> · FPCA</td>
 <td style="text-align: right;">0.929</td>
 <td style="text-align: right;">0.32</td>
@@ -653,7 +662,7 @@ window.Quarto = {
 <td style="text-align: right;">0.939</td>
 <td style="text-align: right;">0.315</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>DTW · <span class="math inline">\(d_{\mathrm{DTW}}(t)\)</span> · FPCA</td>
 <td style="text-align: right;">0.942</td>
 <td style="text-align: right;">0.40</td>
@@ -662,7 +671,7 @@ window.Quarto = {
 <td style="text-align: right;">0.963</td>
 <td style="text-align: right;">0.447</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>이산 프레셰 · <span class="math inline">\(d_{\mathrm{F}}(t)\)</span> · FPCA</td>
 <td style="text-align: right;">0.946</td>
 <td style="text-align: right;">0.42</td>
@@ -671,7 +680,7 @@ window.Quarto = {
 <td style="text-align: right;">0.942</td>
 <td style="text-align: right;">0.384</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>하우스도르프 · <span class="math inline">\(d_{\mathrm{H}}(t)\)</span> · FPCA</td>
 <td style="text-align: right;">0.948</td>
 <td style="text-align: right;">0.43</td>
@@ -679,6 +688,15 @@ window.Quarto = {
 <td style="text-align: right;">0.49</td>
 <td style="text-align: right;">0.946</td>
 <td style="text-align: right;">0.377</td>
+</tr>
+<tr class="odd">
+<td><strong>스칼라</strong> (쌍마다 값 하나)</td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
 </tr>
 <tr class="even">
 <td>eTPT(TypeC) · <span class="math inline">\(\rho\)</span> 평균 · 행렬</td>
