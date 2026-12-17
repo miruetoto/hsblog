@@ -589,19 +589,17 @@ window.Quarto = {
 <li>Step 2는 TPT를 적용하는 과정임. 확장된 TPT는 두 항적이 각 <span class="math inline">\(t\)</span> 마다 얼마나 비슷한지(<span class="math inline">\(\mathrm{IoU}(t)\)</span>)와 얼마나 비슷하지 않은지(<span class="math inline">\(\mathrm{Gap}(t)\)</span>)를 동시에 예민하게 측정함. 즉 이 논문의 메인 기여는 해석하기 어려운 주어진 자료 <span class="math inline">\((t,X_t,Y_t)\)</span> 를 거의 정보 손실 없이 좀 더 다루기 쉬운 <span class="math inline">\((t,\mathrm{IoU}(t))\)</span>, <span class="math inline">\((t,\mathrm{Gap}(t))\)</span> 와 같은 형태로 변환하는 데 있음.</li>
 <li>Step 3은 2-클래스 분류를 하는 과정임(앵커의 정답을 알 때 상대가 앵커와 같은 쪽인지). 이 분류기의 결과가 Step 4-5에 거의 그대로 쓰이므로 이 분류기의 성능이 매우 중요함.
 <ul>
-<li>처음에는 세 클래스(NN · NA · AA)를 한꺼번에 학습했는데, 앵커의 정답을 알면 쌍은 두 클래스뿐이라 학습도 2-클래스로 바꿈 → F1 0.71 → 0.82(맞힌 비정상 20 → 23척).</li>
 <li>그런데 사실 좀 틀려도 괜찮음.</li>
 <li>어차피 Step 4-5에서 새로운 관측치가 기존 관측치들과 얼마나 다른지 판단할 때는, 새로운 관측치를 항적 1(정답 앎)과 비교해 같은 쪽인지 다른 쪽인지, 항적 2와 비교해 같은 쪽인지 다른 쪽인지, … 를 항적 <span class="math inline">\(n\)</span>까지 모두 판단한 결과를 다 활용하기 때문임.</li>
 <li>그래서 몇 개가 틀려도 전체가 다 같이 틀리지만 않으면 Step 4-5를 거쳐 나오는 최종 성능은 좋음.</li>
 </ul></li>
 </ul>
-<p><code>-</code> 참고: Step 3 에서 사용하는 분류기의 종류, Step 4-5 에서 사용하는 분류기의 종류는 사용자가 자유롭게 고를 수 있음.</p>
+<p><code>-</code> 참고: Step 3 에서 사용하는 classifier의 종류와 Step 4-5 에서 사용하는 분류 방식은 사용자가 자유롭게 고를 수 있음.</p>
 <p><code>-</code> 평가: leave-one-out(LOO).</p>
 <ul>
 <li>배 <span class="math inline">\(i\)</span> 마다 <span class="math inline">\(i\)</span> 가 낀 쌍을 모두 빼고 Step 3 을 맞춘 뒤 Step 4 · 5 로 배 <span class="math inline">\(i\)</span> 를 판정함.</li>
 <li>train/test로 나누어서 하지 않은 이유는 전쟁 이후 항적 수가 너무 적기 때문임.</li>
 </ul>
-<p><code>-</code> 비교: 같은 과정에 <span class="math inline">\(\rho(t)\)</span> 곡선과 기존 넷(4.2)의 거리 곡선을 넣음. 유클리드는 같은 시각의 두 배 사이 거리 <span class="math inline">\(d_{\mathrm{E}}(t)\)</span> 이고, DTW · 이산 프레셰 · 하우스도르프는 같은 창 안의 두 조각 사이 거리 <span class="math inline">\(d_{\mathrm{DTW}}(t)\)</span> · <span class="math inline">\(d_{\mathrm{F}}(t)\)</span> · <span class="math inline">\(d_{\mathrm{H}}(t)\)</span> 임.</p>
 </section>
 <section id="결과" class="level2">
 <h2 class="anchored" data-anchor-id="결과">6.2 결과</h2>
