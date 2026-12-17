@@ -447,16 +447,15 @@ window.Quarto = {
 </div>
 <p><code>-</code> 거리 행렬 · 유사도 행렬이 얼마나 좋은지를 가늠하는 지표로, 6절과 같은 분류기의 분류 결과를 살펴보았음(배 하나 빼기로 잼 · 배 분류는 6.1 의 Step 5 · <span class="math inline">\(\tau\)</span> 와 임계는 방법마다 그 안에서 고름).</p>
 <table class="caption-top table">
-<caption>배 591척(정상 565 · 비정상 26)을 나눈 결과. ACC = accuracy · PRE = precision · REC = recall · AUC = area under the ROC curve · PR-AUC = area under the precision–recall curve · TP = true positive.</caption>
+<caption>배 591척(정상 565 · 비정상 26)을 나눈 결과. ACC = accuracy · PRE = precision · REC = recall · AUC = area under the ROC curve · PR-AUC = area under the precision–recall curve.</caption>
 <colgroup>
-<col style="width: 42%">
+<col style="width: 44%">
 <col style="width: 9%">
 <col style="width: 8%">
 <col style="width: 8%">
 <col style="width: 8%">
 <col style="width: 9%">
 <col style="width: 9%">
-<col style="width: 4%">
 </colgroup>
 <thead>
 <tr class="header">
@@ -467,7 +466,6 @@ window.Quarto = {
 <th style="text-align: right;">F1</th>
 <th style="text-align: right;">AUC</th>
 <th style="text-align: right;">PR-AUC</th>
-<th style="text-align: right;">예측 양성 · TP</th>
 </tr>
 </thead>
 <tbody>
@@ -479,7 +477,6 @@ window.Quarto = {
 <td style="text-align: right;"><strong>0.37</strong></td>
 <td style="text-align: right;">0.805</td>
 <td style="text-align: right;"><strong>0.305</strong></td>
-<td style="text-align: right;">33 · 11</td>
 </tr>
 <tr class="even">
 <td>확장된 TPT 최댓값</td>
@@ -489,7 +486,6 @@ window.Quarto = {
 <td style="text-align: right;">0.07</td>
 <td style="text-align: right;">0.647</td>
 <td style="text-align: right;">0.105</td>
-<td style="text-align: right;">66 · 3</td>
 </tr>
 <tr class="odd">
 <td>확장된 TPT 최솟값(<span class="math inline">\(d_\tau=1-\min_t\rho_t^\tau\)</span>)</td>
@@ -499,7 +495,6 @@ window.Quarto = {
 <td style="text-align: right;">0.29</td>
 <td style="text-align: right;"><strong>0.810</strong></td>
 <td style="text-align: right;">0.247</td>
-<td style="text-align: right;">58 · 12</td>
 </tr>
 <tr class="even">
 <td>기존: 유클리드</td>
@@ -509,7 +504,6 @@ window.Quarto = {
 <td style="text-align: right;">0.29</td>
 <td style="text-align: right;">0.740</td>
 <td style="text-align: right;">0.197</td>
-<td style="text-align: right;">65 · 13</td>
 </tr>
 <tr class="odd">
 <td>기존: DTW</td>
@@ -519,7 +513,6 @@ window.Quarto = {
 <td style="text-align: right;">0.17</td>
 <td style="text-align: right;">0.794</td>
 <td style="text-align: right;">0.177</td>
-<td style="text-align: right;">69 · 8</td>
 </tr>
 <tr class="even">
 <td>기존: 이산 프레셰</td>
@@ -529,7 +522,6 @@ window.Quarto = {
 <td style="text-align: right;">0.22</td>
 <td style="text-align: right;">0.690</td>
 <td style="text-align: right;">0.168</td>
-<td style="text-align: right;">47 · 8</td>
 </tr>
 <tr class="odd">
 <td>기존: 하우스도르프</td>
@@ -539,7 +531,6 @@ window.Quarto = {
 <td style="text-align: right;">0.24</td>
 <td style="text-align: right;">0.697</td>
 <td style="text-align: right;">0.148</td>
-<td style="text-align: right;">41 · 8</td>
 </tr>
 </tbody>
 </table>
@@ -606,14 +597,13 @@ window.Quarto = {
 <table class="caption-top table">
 <caption>배 591척(정상 565 · 비정상 26)을 분류한 결과</caption>
 <colgroup>
-<col style="width: 9%">
-<col style="width: 12%">
-<col style="width: 12%">
-<col style="width: 12%">
-<col style="width: 12%">
-<col style="width: 12%">
-<col style="width: 12%">
-<col style="width: 12%">
+<col style="width: 11%">
+<col style="width: 14%">
+<col style="width: 14%">
+<col style="width: 14%">
+<col style="width: 14%">
+<col style="width: 14%">
+<col style="width: 14%">
 </colgroup>
 <thead>
 <tr class="header">
@@ -624,7 +614,6 @@ window.Quarto = {
 <th style="text-align: right;">F1</th>
 <th style="text-align: right;">AUC</th>
 <th style="text-align: right;">PR-AUC</th>
-<th style="text-align: right;">예측 양성 · TP</th>
 </tr>
 </thead>
 <tbody>
@@ -636,7 +625,6 @@ window.Quarto = {
 <td style="text-align: right;"><span style="color:#C0392B"><strong>0.82</strong></span></td>
 <td style="text-align: right;"><span style="color:#C0392B"><strong>0.994</strong></span></td>
 <td style="text-align: right;"><span style="color:#C0392B"><strong>0.833</strong></span></td>
-<td style="text-align: right;"><span style="color:#C0392B">30 · 23</span></td>
 </tr>
 <tr class="even">
 <td><span class="math inline">\(\rho(t)\)</span> 펜 셋 C · E · H MFPCA Chiou</td>
@@ -646,7 +634,6 @@ window.Quarto = {
 <td style="text-align: right;">0.65</td>
 <td style="text-align: right;">0.986</td>
 <td style="text-align: right;">0.750</td>
-<td style="text-align: right;">26 · 17</td>
 </tr>
 <tr class="odd">
 <td><span class="math inline">\(\rho(t)\)</span> 펜 C FPCA</td>
@@ -656,7 +643,6 @@ window.Quarto = {
 <td style="text-align: right;">0.61</td>
 <td style="text-align: right;">0.976</td>
 <td style="text-align: right;">0.571</td>
-<td style="text-align: right;">36 · 19</td>
 </tr>
 <tr class="even">
 <td>기존: <span class="math inline">\(d_{\mathrm{E}}(t)=D(t)\)</span> FPCA</td>
@@ -666,7 +652,6 @@ window.Quarto = {
 <td style="text-align: right;">0.40</td>
 <td style="text-align: right;">0.939</td>
 <td style="text-align: right;">0.315</td>
-<td style="text-align: right;">44 · 14</td>
 </tr>
 <tr class="odd">
 <td>기존: <span class="math inline">\(d_{\mathrm{DTW}}(t)\)</span> FPCA</td>
@@ -676,7 +661,6 @@ window.Quarto = {
 <td style="text-align: right;">0.48</td>
 <td style="text-align: right;">0.963</td>
 <td style="text-align: right;">0.447</td>
-<td style="text-align: right;">40 · 16</td>
 </tr>
 <tr class="even">
 <td>기존: <span class="math inline">\(d_{\mathrm{F}}(t)\)</span> FPCA</td>
@@ -686,7 +670,6 @@ window.Quarto = {
 <td style="text-align: right;">0.50</td>
 <td style="text-align: right;">0.942</td>
 <td style="text-align: right;">0.384</td>
-<td style="text-align: right;">38 · 16</td>
 </tr>
 <tr class="odd">
 <td>기존: <span class="math inline">\(d_{\mathrm{H}}(t)\)</span> FPCA</td>
@@ -696,7 +679,6 @@ window.Quarto = {
 <td style="text-align: right;">0.49</td>
 <td style="text-align: right;">0.946</td>
 <td style="text-align: right;">0.377</td>
-<td style="text-align: right;">35 · 15</td>
 </tr>
 <tr class="even">
 <td>확장된 TPT 평균(행렬)</td>
@@ -706,7 +688,6 @@ window.Quarto = {
 <td style="text-align: right;">0.37</td>
 <td style="text-align: right;">0.805</td>
 <td style="text-align: right;">0.305</td>
-<td style="text-align: right;">33 · 11</td>
 </tr>
 <tr class="odd">
 <td>확장된 TPT 최댓값(행렬)</td>
@@ -716,7 +697,6 @@ window.Quarto = {
 <td style="text-align: right;">0.07</td>
 <td style="text-align: right;">0.647</td>
 <td style="text-align: right;">0.105</td>
-<td style="text-align: right;">66 · 3</td>
 </tr>
 <tr class="even">
 <td>확장된 TPT 최솟값(행렬)</td>
@@ -726,7 +706,6 @@ window.Quarto = {
 <td style="text-align: right;">0.29</td>
 <td style="text-align: right;">0.810</td>
 <td style="text-align: right;">0.247</td>
-<td style="text-align: right;">58 · 12</td>
 </tr>
 <tr class="odd">
 <td>기존: 유클리드(행렬)</td>
@@ -736,7 +715,6 @@ window.Quarto = {
 <td style="text-align: right;">0.29</td>
 <td style="text-align: right;">0.740</td>
 <td style="text-align: right;">0.197</td>
-<td style="text-align: right;">65 · 13</td>
 </tr>
 <tr class="even">
 <td>기존: DTW(행렬)</td>
@@ -746,7 +724,6 @@ window.Quarto = {
 <td style="text-align: right;">0.17</td>
 <td style="text-align: right;">0.794</td>
 <td style="text-align: right;">0.177</td>
-<td style="text-align: right;">69 · 8</td>
 </tr>
 <tr class="odd">
 <td>기존: 이산 프레셰(행렬)</td>
@@ -756,7 +733,6 @@ window.Quarto = {
 <td style="text-align: right;">0.22</td>
 <td style="text-align: right;">0.690</td>
 <td style="text-align: right;">0.168</td>
-<td style="text-align: right;">47 · 8</td>
 </tr>
 <tr class="even">
 <td>기존: 하우스도르프(행렬)</td>
@@ -766,7 +742,6 @@ window.Quarto = {
 <td style="text-align: right;">0.24</td>
 <td style="text-align: right;">0.697</td>
 <td style="text-align: right;">0.148</td>
-<td style="text-align: right;">41 · 8</td>
 </tr>
 </tbody>
 </table>
